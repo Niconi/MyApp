@@ -1,9 +1,8 @@
 <resources>
-
-    <!-- Base application theme. -->
     <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
         <!-- Customize your theme here. -->
         <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+        <!-- Set white background to hide default splash -->
+        <item name="android:windowBackground">@color/white</item>
     </style>
-
 </resources>

@@ -6,6 +6,8 @@ import com.facebook.react.ReactApplication
 import com.facebook.react.ReactHost
 import com.facebook.react.ReactNativeApplicationEntryPoint.loadReactNative
 import com.facebook.react.defaults.DefaultReactHost.getDefaultReactHost
+import com.reactnativekeyboardcontroller.KeyboardControllerPackage
+
 
 class MainApplication : Application(), ReactApplication {
 
@@ -24,4 +26,11 @@ class MainApplication : Application(), ReactApplication {
     super.onCreate()
     loadReactNative(this)
   }
+
+  override fun getPackages(): MutableList<ReactPackage> {
+    val packages = PackageList(this).packages
+    packages.add(KeyboardControllerPackage())
+    return packages
+}
+
 }
